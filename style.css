@@ -1,0 +1,270 @@
+/* Importation des polices */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* --- VARIABLES DE COULEURS (DARK MODE) --- */
+:root {
+    --bg-black: #050505; /* Noir profond */
+    --bg-gray-1: #111111; /* Gris très foncé pour contraster légèrement */
+    --bg-gray-2: #1a1a1a; /* Gris un peu plus clair pour la 3e section */
+    
+    --text-white: #F4ECE1; /* Un blanc légèrement cassé (beige) pour l'élégance */
+    --text-muted: #888888; /* Gris pour les textes secondaires */
+    
+    --font-titre: 'Playfair Display', serif;
+    --font-texte: 'Inter', sans-serif;
+}
+
+/* --- RESET GLOBAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-black);
+    color: var(--text-white);
+    font-family: var(--font-texte);
+    overflow-x: hidden; /* Empêche de scroller sur le côté à cause des fleurs */
+}
+
+/* --- EN-TÊTE & NAVIGATION --- */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 4rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav ul { list-style: none; display: flex; gap: 2.5rem; }
+nav a { 
+    text-decoration: none; 
+    color: var(--text-white); 
+    font-weight: 600; 
+    transition: opacity 0.3s ease;
+}
+nav a:hover { opacity: 0.5; }
+
+.logo-center span {
+    font-size: 1.5rem;
+    color: var(--text-white);
+}
+
+/* --- SECTIONS (PANELS) --- */
+.panel {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    padding: 6rem 4rem 4rem 4rem;
+}
+
+/* Couleurs de fond par section */
+.bg-black { background-color: var(--bg-black); }
+.bg-gray-1 { background-color: var(--bg-gray-1); }
+.bg-gray-2 { background-color: var(--bg-gray-2); }
+
+/* --- TYPOGRAPHIE --- */
+.hero-content {
+    text-align: center;
+    position: relative;
+    z-index: 10;
+}
+
+h1 {
+    font-family: var(--font-titre);
+    font-size: clamp(5rem, 15vw, 14rem); /* S'adapte à la taille de l'écran */
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+h2 {
+    font-family: var(--font-titre);
+    font-size: clamp(3rem, 10vw, 8rem);
+    text-align: center;
+    margin-bottom: 3rem;
+    letter-spacing: -1px;
+}
+
+.decor-number {
+    position: absolute;
+    top: 10%;
+    right: 15%;
+    font-family: var(--font-titre);
+    font-style: italic;
+    font-size: 1.5rem;
+    color: var(--text-muted);
+}
+
+.hero-footer {
+    position: absolute;
+    bottom: 3rem;
+    left: 4rem;
+    max-width: 350px;
+    font-size: 0.75rem;
+    line-height: 1.6;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    z-index: 10;
+}
+
+.page-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    z-index: 10;
+}
+
+.large-text {
+    font-family: var(--font-titre);
+    font-size: 2.5rem;
+    line-height: 1.4;
+    margin-bottom: 2rem;
+}
+
+/* --- ANIMATIONS AU SCROLL --- */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(80px);
+    transition: opacity 1s ease-out, transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+    will-change: opacity, transform;
+}
+
+.animate-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+#accueil {
+    position: relative;
+    overflow: hidden; 
+}
+
+/* On modifie le conteneur des fleurs */
+#flower-container {
+    position: absolute; /* Modifié : absolute au lieu de fixed */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.flower {
+    position: absolute;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    will-change: transform;
+    /* Un léger flou pour donner un effet de profondeur */
+    filter: blur(2px) opacity(0.8); 
+}
+
+/* Style pour les tags (Soft Skills) */
+.tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.tag {
+    border: 1px solid var(--text-muted);
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    color: var(--text-white);
+}
+
+/* Style pour enlever les puces classiques des listes de compétences */
+.skills-column ul {
+    list-style: none;
+}
+
+.skills-column li {
+    margin-bottom: 0.5rem;
+    color: var(--text-white);
+    opacity: 0.9;
+}
+
+/* =========================================
+   STYLE POUR LA DOUBLE TIMELINE (PARCOURS)
+   ========================================= */
+
+.timeline-split {
+    display: flex;
+    gap: 4rem; /* Espace entre les deux colonnes */
+    text-align: left;
+    margin-top: 3rem;
+}
+
+.timeline-column {
+    flex: 1; /* Chaque colonne prend 50% de la place */
+}
+
+.timeline-title {
+    font-family: var(--font-titre);
+    font-size: 2rem;
+    color: var(--text-white);
+    margin-bottom: 2rem;
+    border-bottom: 1px solid var(--bg-gray-2);
+    padding-bottom: 1rem;
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 2.5rem;
+    border-left: 2px solid var(--bg-gray-2); /* La ligne verticale */
+}
+
+/* Le petit point sur la ligne du temps */
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -6px; /* Ajusté pour centrer sur la bordure de 2px */
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--text-muted);
+    transition: background-color 0.3s ease;
+}
+
+.timeline-item:hover::before {
+    background-color: var(--text-white); /* Le point s'allume au survol */
+}
+
+.timeline-item h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.3rem;
+    color: var(--text-white);
+}
+
+.timeline-date {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- RESPONSIVE DESIGN (Mobiles) --- */
+/* Si l'écran fait moins de 768px de large (tablettes/téléphones), on passe sur 1 seule colonne */
+@media (max-width: 768px) {
+    .timeline-split {
+        flex-direction: column;
+        gap: 2rem;
+    }
+}

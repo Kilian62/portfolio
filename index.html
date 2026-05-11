@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Interactif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    <header>
+        <nav class="nav-left">
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#experiences">Expériences</a></li>
+                <li><a href="assets/CV_Daboval.pdf" download>CV</a></li>
+            </ul>
+        </nav>
+        <nav class="nav-right">
+            <ul>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>                                                           
+
+    <section id="accueil" class="panel bg-yellow">
+                                                                                    
+        <div class="hero-content">
+            <div id="flower-container"></div>   
+            <h1 class="animate-on-scroll">Kilian.</h1>
+            <span class="decor decor-number animate-on-scroll" style="transition-delay: 0.2s;">DABOVAL</span>
+        </div>
+        <div class="hero-footer animate-on-scroll" style="transition-delay: 0.4s;">
+            <p><strong>Developper Web</strong><br>
+            Étudiant en BUT informatique.<br> 
+            "Le calme pour analyser, l'optimisme pour innover."</p>
+        </div>
+    </section>
+
+    <section id="apropos" class="panel bg-gray-1">
+        <div class="page-content">
+            <h2 class="animate-on-scroll">À propos</h2>
+            
+            <p class="animate-on-scroll large-text" style="transition-delay: 0.2s;">
+                Étudiant curieux, d'un naturel calme, optimiste et toujours à l'écoute.
+            </p>
+            
+            <p class="animate-on-scroll" style="transition-delay: 0.4s;">
+                En dehors du code, je cultive mon esprit d'équipe et ma persévérance à travers le Volley-Ball 
+                en compétition (pratiqué depuis 15 ans) et ma passion pour la musique, notamment par la 
+                pratique de la basse à niveau amateur.
+            </p>
+
+            <p class="animate-on-scroll" style="transition-delay: 0.5s; margin-top: 1.5rem;">
+                Si je devais avouer une faiblesse : mon côté obstiné lorsqu'il s'agit de mes idées. Étant d'un naturel
+                rationnel, j'ai souvent du mal à démordre d'une conviction tant qu'on ne m'a pas apporté de preuve
+                concrète du contraire. Un trait de caractère qui garantit des choix basés sur les faits, même s'il me
+                demande parfois un petit effort de flexibilité.
+            </p>
+
+            <div class="tags animate-on-scroll" style="transition-delay: 0.6s; margin-top: 2.5rem;">
+                <span class="tag">Calme</span>
+                <span class="tag">Sérieux</span>
+                <span class="tag">Optimiste</span>
+                <span class="tag">Curieux</span>
+                <span class="tag">A l'écoute</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="competences" class="panel bg-gray-2">
+        <div class="page-content">
+            <h2 class="animate-on-scroll">Compétences</h2>
+            
+            <p class="animate-on-scroll" style="transition-delay: 0.2s;">
+                Mon parcours technique m'a permis d'explorer la programmation système (Arduino en BTS) avant de me spécialiser 
+                dans le développement logiciel et web en BUT Informatique avec des languages tel que html, php, css ou encore
+                 java pour le développement en général.
+            </p>
+
+            <div class="skills-grid animate-on-scroll" style="transition-delay: 0.4s; display: flex; gap: 2rem; justify-content: center; margin-top: 3rem; text-align: left;">
+                
+                <div class="skills-column">
+                    <h3 style="margin-bottom: 1rem; color: var(--text-muted); font-family: var(--font-titre); font-size: 1.5rem;">Langages</h3>
+                    <ul>
+                        <li>HTML / CSS</li>
+                        <li>PHP / MySQL</li>
+                        <li>C / C++</li>
+                        <li>Java</li>
+                        <li>Python</li>
+                    </ul>
+                </div>
+
+                <div class="skills-column">
+                    <h3 style="margin-bottom: 1rem; color: var(--text-muted); font-family: var(--font-titre); font-size: 1.5rem;">Outils</h3>
+                    <ul>
+                        <li>Visual Studio Code & Git</li>
+                        <li>SQLDeveloper</li>
+                        <li>Figma & Canva</li>
+                        <li>Gimp & DaVinci Resolve</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projet-phare" class="panel bg-black overflow-hidden">
+        <div class="page-content">
+            <h2 class="animate-on-scroll">L'Expérience</h2>
+            
+            <p class="animate-on-scroll large-text" style="transition-delay: 0.2s;">
+                Immersion entrepreneuriale : Création d'une plateforme web de A à Z.
+            </p>
+
+            <div class="animate-on-scroll" style="transition-delay: 0.4s; text-align: left; margin-top: 2rem;">
+                <h3 style="font-family: var(--font-titre); font-size: 1.8rem; margin-bottom: 1rem; color: var(--text-muted);">Développement en totale autonomie</h3>
+                <p style="margin-bottom: 1.5rem; line-height: 1.8;">
+                    Lors de mon stage au sein d'une entreprise individuelle, j'ai été confronté à un environnement de travail 100% en distanciel. Cette configuration a été un véritable test pour mon autodiscipline et ma proactivité. J'y ai conçu une plateforme complète en utilisant des outils modernes : <strong>Flask</strong> pour la logique interne et <strong>Tailwind CSS</strong> pour l'interface visuelle.
+                </p>
+
+                <div style="width: 100%; height: 300px; background-color: var(--bg-gray-1); display: flex; justify-content: center; align-items: center; margin-bottom: 1.5rem; border-radius: 8px; overflow: hidden;">
+                    <img src="assets/screen.png" style="max-width: 100%; max-height: 100%; object-fit: contain;" alt="Aperçu du projet de stage">
+                </div>
+
+                <p style="line-height: 1.8;">
+                    Au-delà du code pur, ce projet m'a permis de mettre en œuvre les fondamentaux de la gestion de projet : rédaction d'un cahier des charges rigoureux, modélisation d'une base de données relationnelle cohérente, et gestion complète de la phase de tests.
+                </p>
+            </div>
+        </div>
+    </section>
+
+   <section id="reflexion" class="panel bg-gray-1">
+        <div class="page-content">
+            <h2 class="animate-on-scroll">Prise de recul</h2>
+            
+            <div class="animate-on-scroll" style="transition-delay: 0.2s; text-align: left; margin-top: 2rem;">
+                
+                <h3 style="font-family: var(--font-titre); font-size: 1.5rem; margin-bottom: 1rem;">Acquis au regard du Programme National (PN)</h3>
+                <p style="margin-bottom: 2rem; line-height: 1.8;">
+                    En confrontant les missions réalisées lors de mon stage aux exigences du Programme National du BUT Informatique, je constate une validation concrète et transversale des compétences cibles. La création complète de la plateforme valide pleinement la compétence <strong>Réaliser</strong> (développement full-stack avec Flask et Tailwind CSS), tandis que la modélisation stricte de l'architecture relationnelle consolide la compétence <strong>Gérer des données</strong>. De plus, la forte autonomie exigée par le travail en distanciel et la rédaction du cahier des charges m'ont permis d'éprouver la <strong>Conduite de projet</strong>. Enfin, ma prise de conscience concernant l'UI/UX donne aujourd'hui tout son sens à la compétence <strong>Concevoir</strong> : j'ai compris qu'au-delà du code, notre rôle est de concevoir des solutions qui répondent de manière intuitive aux besoins des utilisateurs finaux.
+                </p>
+
+                <h3 style="font-family: var(--font-titre); font-size: 1.5rem; margin-bottom: 1rem;">Difficulté surmontée : L'importance vitale du design</h3>
+                <p style="margin-bottom: 2rem; line-height: 1.8;">
+                    Ce stage de deuxième année a agi comme un véritable révélateur sur un point précis : le manque général de 
+                    formation au design (UI/UX) dans les parcours de développeurs. Habituellement concentrés sur la performance
+                     technique de notre code, nous sous-estimons souvent l'importance de l'interface. Sur le terrain, j'ai eu 
+                     l'occasion de constater qu'une application techniquement parfaite n'est rien si elle n'est pas pensée pour 
+                     l'utilisateur, ce qui m'a poussé à me former par moi-même sur ces enjeux.
+                </p>
+
+                <h3 style="font-family: var(--font-titre); font-size: 1.5rem; margin-bottom: 1rem;">Évolution de ma vision professionnelle</h3>
+                <p style="margin-bottom: 2rem; line-height: 1.8;">
+                    Cette expérience a profondément fait évoluer mon ambition. L'observation de l'évolution exponentielle de l'IA
+                     dans la génération de syntaxe informatique m'a fait réaliser une chose essentielle : <strong>un code parfait 
+                        ne sauvera jamais une interface désagréable.</strong> La véritable valeur ajoutée réside aujourd'hui 
+                        dans l'expérience utilisateur. C'est pourquoi je réoriente mon projet professionnel vers la conception 
+                        fonctionnelle et le design UI/UX, des domaines où l'empathie et la créativité humaines restent irremplaçables.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="parcours" class="panel bg-black">
+        <div class="page-content" style="max-width: 1000px;">
+            <h2 class="animate-on-scroll">Parcours</h2>
+            
+            <div class="timeline-split animate-on-scroll" style="transition-delay: 0.2s;">
+                
+                <div class="timeline-column">
+                    <h3 class="timeline-title">Formations</h3>
+                    
+                    <div class="timeline-item">
+                        <h4>BUT Informatique</h4>
+                        <p class="timeline-date">2024 - 2027 | IUT d'Amiens</p>
+                        <p>Apprentissage approfondi des langages de programmation, de la gestion de base de données et maîtrise d'outils numériques (Figma, Git).</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h4>BTS SNIR</h4>
+                        <p class="timeline-date">Sept. 2022 - Juin 2023 | Lycée Édouard Branly</p>
+                        <p>Initiation à l'informatique système, programmation Arduino et fonctionnement d'architectures réseau et serveurs.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h4>Baccalauréat STI2D</h4>
+                        <p class="timeline-date">Sept. 2020 - Juin 2022 | Lycée Édouard Branly</p>
+                        <p>Découverte de l'outil informatique, création de premiers programmes et acquisition de bases solides en logique et en mécanique.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-column">
+                    <h3 class="timeline-title">Expériences Pro</h3>
+                    
+                    <div class="timeline-item">
+                        <h4>Stage : Développeur Web (Full-Stack)</h4>
+                        <p class="timeline-date">2ème année BUT | Entreprise Individuelle</p>
+                        <p>Développement de A à Z d'une plateforme web en totale autonomie (100% distanciel). Utilisation de Flask (Backend) et Tailwind CSS (Frontend). Modélisation de la BDD et gestion des tests.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h4>Vendeur (Job d'été)</h4>
+                        <p class="timeline-date">Juillet - Août 2025 | E.Leclerc (Bois-d'Arcy)</p>
+                        <p>Retour ponctuel au sein de l'équipe pour la saison estivale. Renfort sur la mise en rayon, la gestion des pics d'affluence et le conseil client.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h4>Vendeur Polyvalent</h4>
+                        <p class="timeline-date">Sept. 2023 - Août 2024 | E.Leclerc (Bois-d'Arcy)</p>
+                        <p>Une année complète d'expérience professionnelle. Développement du sens du contact client, gestion rigoureuse des stocks et mise en rayon. Une expérience clé pour développer mon autonomie.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="panel bg-gray-1">
+        <div class="page-content">
+            <h2 class="animate-on-scroll">Contact</h2>
+            <p class="animate-on-scroll large-text" style="transition-delay: 0.2s;">
+                Un projet ? Une opportunité ?<br>N'hésitez pas à me contacter.
+            </p>
+            
+            <div class="contact-links animate-on-scroll" style="transition-delay: 0.4s; margin-top: 3rem; display: flex; flex-direction: column; gap: 1rem;">
+                <a href="mailto:dabovalkilian@gmail.com" style="color: var(--text-white); font-size: 1.2rem; text-decoration: underline;">dabovalkilian@gmail.com</a>
+                <span style="color: var(--text-muted);">07 89 45 10 02</span>
+                <span style="color: var(--text-muted);">Amiens (80000) - Mobilité: Permis B & Véhicule</span>
+                <a href="https://github.com/Kilian62" target="_blank" style="color: var(--text-white); margin-top: 1rem; text-transform: uppercase; font-weight: 600;">Mon Profil GitHub ↗</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
