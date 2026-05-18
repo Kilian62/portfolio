@@ -1,14 +1,14 @@
 /* Importation des polices */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
 
-/* --- VARIABLES DE COULEURS (DARK MODE) --- */
+/* --- VARIABLES DE COULEURS (DARK MODE ÉCLAIRCI) --- */
 :root {
     --bg-black: #050505; /* Noir profond */
-    --bg-gray-1: #111111; /* Gris très foncé pour contraster légèrement */
-    --bg-gray-2: #1a1a1a; /* Gris un peu plus clair pour la 3e section */
+    --bg-gray-1: #1E1E1E; /* Gris beaucoup plus clair pour un meilleur contraste */
+    --bg-gray-2: #2A2A2A; /* Gris encore plus clair pour la 3e section */
     
     --text-white: #F4ECE1; /* Un blanc légèrement cassé (beige) pour l'élégance */
-    --text-muted: #888888; /* Gris pour les textes secondaires */
+    --text-muted: #BBBBBB; /* Gris clair pour les textes secondaires, bien plus lisible */
     
     --font-titre: 'Playfair Display', serif;
     --font-texte: 'Inter', sans-serif;
@@ -28,6 +28,12 @@ body {
     overflow-x: hidden; /* Empêche de scroller sur le côté à cause des fleurs */
 }
 
+/* --- TAILLES DES TEXTES GLOBALES --- */
+p {
+    font-size: 1.15rem; /* Textes généraux agrandis */
+    line-height: 1.9; /* Plus d'espace entre les lignes pour aérer la lecture */
+}
+
 /* --- EN-TÊTE & NAVIGATION --- */
 header {
     position: fixed;
@@ -37,7 +43,7 @@ header {
     display: flex;
     justify-content: space-between;
     padding: 2rem 4rem;
-    font-size: 0.8rem;
+    font-size: 0.9rem; /* Menu légèrement agrandi */
     text-transform: uppercase;
     letter-spacing: 2px;
 }
@@ -96,11 +102,11 @@ h2 {
 
 .decor-number {
     position: absolute;
-    top: 10%;
-    right: 15%;
+    top: 12%; /* Légèrement redescendu pour s'aligner avec le texte plus gros */
+    right: 12%; 
     font-family: var(--font-titre);
     font-style: italic;
-    font-size: 1.5rem;
+    font-size: clamp(2rem, 2.5vw, 4.5rem); /* C'est ici que ça grossit considérablement ! */
     color: var(--text-muted);
 }
 
@@ -108,8 +114,8 @@ h2 {
     position: absolute;
     bottom: 3rem;
     left: 4rem;
-    max-width: 350px;
-    font-size: 0.75rem;
+    max-width: 380px; /* Un peu plus large pour que le texte rentre bien */
+    font-size: 0.95rem; /* Agrandissement important ici */
     line-height: 1.6;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -144,15 +150,14 @@ h2 {
     transform: translateY(0);
 }
 
-
+/* --- SYSTÈME DE FLEURS --- */
 #accueil {
     position: relative;
     overflow: hidden; 
 }
 
-/* On modifie le conteneur des fleurs */
 #flower-container {
-    position: absolute; /* Modifié : absolute au lieu de fixed */
+    position: absolute; 
     top: 0;
     left: 0;
     width: 100%;
@@ -167,11 +172,10 @@ h2 {
     background-repeat: no-repeat;
     background-position: center;
     will-change: transform;
-    /* Un léger flou pour donner un effet de profondeur */
     filter: blur(2px) opacity(0.8); 
 }
 
-/* Style pour les tags (Soft Skills) */
+/* --- TAGS & COMPÉTENCES --- */
 .tags {
     display: flex;
     justify-content: center;
@@ -181,13 +185,12 @@ h2 {
 
 .tag {
     border: 1px solid var(--text-muted);
-    padding: 0.5rem 1.5rem;
+    padding: 0.6rem 1.6rem;
     border-radius: 50px;
-    font-size: 0.9rem;
+    font-size: 1rem; /* Tags légèrement agrandis */
     color: var(--text-white);
 }
 
-/* Style pour enlever les puces classiques des listes de compétences */
 .skills-column ul {
     list-style: none;
 }
@@ -196,6 +199,7 @@ h2 {
     margin-bottom: 0.5rem;
     color: var(--text-white);
     opacity: 0.9;
+    font-size: 1.1rem; /* Listes de langages agrandies */
 }
 
 /* =========================================
@@ -204,13 +208,13 @@ h2 {
 
 .timeline-split {
     display: flex;
-    gap: 4rem; /* Espace entre les deux colonnes */
+    gap: 4rem; 
     text-align: left;
     margin-top: 3rem;
 }
 
 .timeline-column {
-    flex: 1; /* Chaque colonne prend 50% de la place */
+    flex: 1; 
 }
 
 .timeline-title {
@@ -226,15 +230,14 @@ h2 {
     position: relative;
     padding-left: 2rem;
     margin-bottom: 2.5rem;
-    border-left: 2px solid var(--bg-gray-2); /* La ligne verticale */
+    border-left: 2px solid var(--bg-gray-2); 
 }
 
-/* Le petit point sur la ligne du temps */
 .timeline-item::before {
     content: '';
     position: absolute;
-    left: -6px; /* Ajusté pour centrer sur la bordure de 2px */
-    top: 5px;
+    left: -6px; 
+    top: 6px; /* Ajusté légèrement à cause de la nouvelle taille de texte */
     width: 10px;
     height: 10px;
     border-radius: 50%;
@@ -243,17 +246,17 @@ h2 {
 }
 
 .timeline-item:hover::before {
-    background-color: var(--text-white); /* Le point s'allume au survol */
+    background-color: var(--text-white); 
 }
 
 .timeline-item h4 {
-    font-size: 1.2rem;
-    margin-bottom: 0.3rem;
+    font-size: 1.3rem; /* Titres de formations agrandis */
+    margin-bottom: 0.4rem;
     color: var(--text-white);
 }
 
 .timeline-date {
-    font-size: 0.85rem;
+    font-size: 1rem; /* Dates agrandies */
     color: var(--text-muted);
     margin-bottom: 0.8rem;
     text-transform: uppercase;
@@ -261,7 +264,6 @@ h2 {
 }
 
 /* --- RESPONSIVE DESIGN (Mobiles) --- */
-/* Si l'écran fait moins de 768px de large (tablettes/téléphones), on passe sur 1 seule colonne */
 @media (max-width: 768px) {
     .timeline-split {
         flex-direction: column;
