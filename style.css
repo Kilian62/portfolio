@@ -270,3 +270,90 @@ h2 {
         gap: 2rem;
     }
 }
+
+/* =========================================
+   STYLE POUR LA GRILLE DE PROJETS (BOXES)
+   ========================================= */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+    text-align: left;
+}
+
+.project-card {
+    background-color: var(--bg-gray-1); /* Utilise le gris plus sombre pour trancher */
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.4s ease;
+}
+
+/* Effet de survol élégant "card lift" */
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Badges de contexte */
+.project-badge {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+}
+
+.label-stage { background-color: rgba(246, 181, 25, 0.15); color: #F6B519; } /* Jaune */
+.label-iut { background-color: rgba(52, 152, 219, 0.15); color: #3498db; }  /* Bleu */
+.label-sae { background-color: rgba(46, 204, 113, 0.15); color: #2ecc71; }  /* Vert */
+
+.project-icon {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-family: monospace;
+}
+
+.project-card h3 {
+    font-family: var(--font-titre);
+    font-size: 1.6rem;
+    color: var(--text-white);
+    margin-bottom: 1rem;
+}
+
+.project-desc {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+    flex-grow: 1; /* Aligne le bas des cartes si un texte est plus court */
+}
+
+/* Mini tags de technos à l'intérieur des cartes */
+.project-techs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tech-tag {
+    font-size: 0.75rem;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--text-white);
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-family: monospace;
+}
